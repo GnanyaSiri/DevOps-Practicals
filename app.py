@@ -12,3 +12,6 @@ print("This is main branch")
 print("This is testing branch")
 
 print('New feature for Q5')
+
+print('Q6 feature update 1')
+print('Q6 feature update 2')
