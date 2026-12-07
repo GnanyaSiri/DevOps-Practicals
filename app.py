@@ -1,4 +1,10 @@
-def add(a, b):
-    return a + b
+print("Welcome to DevOps Practicals!")
 
-print(add(10, 20))
+a = 10
+b = 20
+
+sum = a + b
+
+print("The sum is:", sum)
+
+print("My first DevOps practical is completed.")
